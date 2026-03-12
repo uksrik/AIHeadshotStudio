@@ -1,0 +1,5 @@
+{
+  "name": "AI Headshot Studio",
+  "description": "Transform casual selfies into professional headshots using AI. Select styles like Corporate, Tech, or Outdoor and refine with text prompts.",
+  "requestFramePermissions": []
+}
